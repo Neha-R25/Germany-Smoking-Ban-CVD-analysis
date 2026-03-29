@@ -41,4 +41,4 @@ ggplot2
 
 ## Visualization
 
-![Mortality Trend](figures/cvd_mortality_trend.png)
+![Mortality Trend](cvd_mortality_trend.png)
